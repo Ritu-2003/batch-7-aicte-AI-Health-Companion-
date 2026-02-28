@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# System files
+.DS_Store
+
+# Models & datasets
+/models/
+/dataset/
+*.h5
+*.pt
+*.ckpt
+
+# Secrets
+.env
